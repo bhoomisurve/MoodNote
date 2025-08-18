@@ -62,6 +62,8 @@ MoodNote is a comprehensive AI-powered mental health companion that helps users 
 - **User Management**: Secure authentication and profile system
 - **Note System**: Journal entries with mood tracking
 - **Recommendation Engine**: Personalized activity suggestions
+- 📊 System Flowchart
+![MoodNote Flowchart](MoodNote(flowchart).png)
 
 ## 🚀 Quick Start
 
@@ -205,5 +207,6 @@ If you or someone you know is in crisis, please reach out for help immediately:
 ---
 
 **⚠️ Important Disclaimer**: MoodNote is designed to support mental health and wellbeing but is not a substitute for professional medical advice, diagnosis, or treatment. Always seek the advice of qualified mental health professionals with questions about your mental health condition.
+
 
 **Developed by**: Bhoomika Surve
